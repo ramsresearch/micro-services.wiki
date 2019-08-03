@@ -23,5 +23,11 @@
 * Services communicate with each other by using well-defined APIs. Internal implementation details of each service are hidden from other services.
 * Services don't need to share the same technology stack, libraries, or frameworks.
 
+### When should you build  microservices?
+* Large applications that require a high release velocity
+* Complex applications that need to be highly scalable
+* Applications with rich domains or many subdomains
+* An organization that consists of small development teams
+
 
 
