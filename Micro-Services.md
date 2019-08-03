@@ -5,8 +5,15 @@
 ### Advantages?
 * Resilient
 * Highly Scalable
-* Independently deployable and 
+* Independently deployable
 * Evolve quickly
+
+### Advantages?
+* Agility -easier to mange bug fixes, no need to rebuild and redeploy the entire app, quickly and easily rollback a release in case of an issue.
+* Small code, small team - easily Manageable by a small team. Code base is easily understandable(as it is small). Adding new feature is very easy as the dependency is minimal
+* Mix of technologies - team can pick their own language, tool, framework
+* Resiliency - if a microservice is unavailable, it wont affect the entire app. It should self heal quickly.
+* Data isolation - much easier to perform schema update as the data is independent
 
 ### Characteristics
 * services are small, independent, and loosely coupled
