@@ -29,6 +29,16 @@
 * Applications with rich domains or many subdomains
 * An organization that consists of small development teams
 
+### Challenges
+ * **Complexity** - a micro service has more components. each system is simple but the entire system is more complex
+
+* **Development and Testing** - when there are service dependencies, developing and refactoring across service boundary is complex
+
+* **Lack of governance** - too many tools, teams, technologies may lead to problem
+
+* **Network congestion and latency** - because of more service interconnection, there will be more congestion and latency
+
+
 
 
 
